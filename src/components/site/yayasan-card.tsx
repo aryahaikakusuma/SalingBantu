@@ -19,7 +19,7 @@ export function YayasanCard({ yayasan, className }: { yayasan: Yayasan; classNam
           {yayasan.initials}
         </span>
         <span className="absolute right-4 top-4 inline-flex items-center gap-1 rounded-full bg-card/85 px-2.5 py-1 text-[11px] font-semibold text-foreground backdrop-blur">
-          <BadgeCheck className="size-3.5 text-gold" fill="currentColor" strokeWidth={0} />
+          <BadgeCheck className="size-3.5 text-primary" />
           Terverifikasi
         </span>
       </div>

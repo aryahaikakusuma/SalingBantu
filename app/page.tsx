@@ -88,7 +88,7 @@ export default function HomePage() {
                     </p>
                   </div>
                   <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-accent px-2.5 py-1 text-[11px] font-semibold text-accent-foreground">
-                    <BadgeCheck className="size-3.5 text-gold" fill="currentColor" strokeWidth={0} />
+                    <BadgeCheck className="size-3.5 text-primary" />
                     Terverifikasi
                   </span>
                 </div>

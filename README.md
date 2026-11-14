@@ -27,14 +27,24 @@ app/
   not-found.tsx           Halaman 404
   error.tsx               Error boundary
   globals.css             Token desain Tailwind 4
+  icon.png                Favicon (mark SalingBantu di kotak hijau)
+  apple-icon.png          Ikon iOS
+  opengraph-image.png     Gambar pratinjau 1200x630 untuk media sosial
 src/
   components/site/        Komponen khusus SalingBantu
   components/ui/          Komponen UI dasar
   data/yayasan.ts         Data contoh (satu-satunya sumber data)
   lib/queries.ts          Lapisan query, satu-satunya pintu ke data
   lib/format.ts           Format rupiah, tanggal, angka
-legacy/                   Prototipe TanStack Start sebelumnya (arsip, tidak dibangun)
+public/
+  brand/logo-mark.png     Mark merek (dua tangan + hati) untuk navbar dan footer
 ```
+
+## Aset merek
+
+Mark, favicon, dan gambar pratinjau diturunkan dari satu berkas logo sumber: latar hijau dihapus, glif dipertahankan sebagai alpha sehingga bisa diwarnai ulang, lalu ditempatkan pada kotak hijau `#3f9d6e`. Wordmark di antarmuka memakai font Baloo 2 (self-host lewat `next/font`) agar tetap tajam di semua ukuran, bukan gambar raster.
+
+Kalau logo berubah, cukup ganti `public/brand/logo-mark.png`, `app/icon.png`, `app/apple-icon.png`, dan `app/opengraph-image.png`; tidak ada kode yang perlu disentuh.
 
 ## Menjalankan
 

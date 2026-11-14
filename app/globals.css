@@ -3,6 +3,7 @@
 @theme {
   --font-sans:
     var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-brand: var(--font-baloo), var(--font-jakarta), ui-sans-serif, sans-serif;
 
   --color-background: oklch(0.985 0.005 95);
   --color-foreground: oklch(0.27 0.03 250);
